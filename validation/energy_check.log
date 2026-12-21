@@ -1,0 +1,11 @@
+bonds per site (each bond once): {'J1par': 1.0, 'J1perp': 0.5, 'J2': 3.0, 'J3': 1.5, 'J4': 3.0}
+set           |dE| BC |dE| Heis FM-zz code  FM-zz dir  Table 4
+Wildes4       5.7e-14   5.7e-14      7.920      7.920     7.92
+Wildes2       4.3e-14   1.4e-14      9.664      9.664     9.66
+Lancon        0.0e+00   5.7e-14     12.640     12.640    12.64
+Yang          5.7e-14   4.3e-14     17.040     17.040    17.04
+Amirabbasi    1.4e-14   3.6e-14     22.350     22.350    22.35
+Olsen         5.5e-14   1.4e-13     26.160     26.160    26.16
+Chaturvedi    5.7e-14   5.0e-14     46.400     46.400    46.40
+DM: code -0.879046777372 direct -0.879046777372 |diff| 1.1e-16
+max |E_code - E_direct| (random configs, total energy, meV): 1.4e-13

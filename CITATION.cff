@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use these data or codes, please cite the article and this archive."
-title: "FePS3-thermodynamic-constraints: data and code for Three thermodynamic constraints on exchange parameters of FePS3"
+title: "FePS3-thermodynamic-constraints: data and code for Published exchange parameters of FePS3 fail a scale-free susceptibility test"
 type: software
-version: 1.0.0
-date-released: 2026-11-23
+version: 1.1.0
+date-released: 2026-12-21
 license: MIT
 repository-code: "https://github.com/nparan83/FePS3-thermodynamic-constraints"
 authors:
@@ -12,11 +12,12 @@ authors:
     affiliation: "Department of Physics, Faculty of Science, Erciyes University, Kayseri, Türkiye"
     orcid: "https://orcid.org/0000-0003-0317-0438"
 abstract: >-
-  Monte Carlo codes (Blume-Capel and classical Heisenberg models), raw Monte Carlo
-  outputs, digitized experimental susceptibility curves and the analysis scripts that
-  generate every table and figure of the article "Three thermodynamic constraints on
-  exchange parameters of FePS3: Neel temperature, longitudinal-susceptibility step and
-  spin-flip fields" (N. Paran, submitted to Physical Review B).
+  Monte Carlo codes (Blume-Capel and classical Heisenberg models, including the
+  Dzyaloshinskii-Moriya term), raw Monte Carlo outputs, code-validation tests against
+  exact chain susceptibilities and an independent bond list, digitized experimental
+  susceptibility curves and the analysis scripts that generate every table and figure
+  of the article "Published exchange parameters of FePS3 fail a scale-free
+  susceptibility test" (N. Paran, submitted for publication).
 keywords:
   - FePS3
   - van der Waals antiferromagnet

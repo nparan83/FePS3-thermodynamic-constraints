@@ -1,6 +1,6 @@
-b8cf892917e7f29fac015b2119239c5c  CITATION.cff
+de28e79dc19f1b17a5eaeae6282b42e5  CITATION.cff
 568b81f05b145bade0688bb31f8bc4d0  LICENSE
-ce1dc371560297650adf40b4d3212349  README.md
+1ba0388eef724512bed5a082c50475cb  README.md
 bb56d1f6cf6efef18028361a8d5814cb  analysis/REPRODUCTION_CHECK.md
 7808bee4af38f5799db867f830f12c6b  analysis/ana7.py
 a09fbb7300fe990676bc3613f43557f3  analysis/exp_F_windows.py
@@ -23,6 +23,7 @@ a07e3f88c78b3b21225ac729a18f9252  analysis/tn_peaks.py
 ea9a46e1651e977425ce3f6e81a1c275  data/derived/MCE_5T_deney_karsilastirma.csv
 a7e5b17e0e95791f441d2fdc2aa3d198  data/derived/MC_v6_analiz.csv
 89ef5adbe7cb64edc7f6d8e9d31d8f74  data/derived/MC_v7_durumlar.csv
+3c6f85842f0058b1582876c2c2eb0107  data/derived/MC_v8_yakinsama_DM.csv
 e9951ac86facbb5b84ffcce6e0d0c168  data/derived/MF_kisitlar.csv
 54d59da0e05aa11a690835c9f729144b  data/derived/TN_Fisher_vs_C_MC.csv
 2a04f11547f7f40e147999177d66bbd9  data/derived/TN_tepe_L24_36_48.csv
@@ -70,4 +71,18 @@ c4977c2c4bd9f7ba9b3df64d617d5bb6  mc/mc_v6/run_mc6.sh
 805a4c939d0c6e1775fde283ed265583  mc/mc_v7/ozet7.py
 a886215d5ab48382e525bf8ca185f557  mc/mc_v7/run_mc7.py
 db8acfe356fd9a47e29e7a7b2c2b467b  mc/mc_v7/run_mc7.sh
+f726e7a465e79b4082a7c9438df8cf3e  mc/mc_v8/fepslib5.py
+8ae1932e09cfeb26fdc830d317ef8353  mc/mc_v8/mc_v8_sonuc.tar.gz
+3d5a04d73f898c440a445579c2476e7e  mc/mc_v8/ozet8.py
+caf778689253587b978d8254f14c9fb5  mc/mc_v8/run_mc8.py
+d7d2178da4b64dcd4db5e870ce275718  mc/mc_v8/run_mc8.sh
 361d528e5b07a4f2d76f865a019e3097  requirements.txt
+18b6760dc0a72828eaf7ccfa631255bb  validation/chain_test.py
+5b55e68d20d9f039faa4c217fb982c09  validation/chain_test_L48.jsonl
+5b55e68d20d9f039faa4c217fb982c09  validation/chain_test_L48.log
+a8f720849d16722b697d5a02363ba5dc  validation/chain_test_L48_afm.jsonl
+a8f720849d16722b697d5a02363ba5dc  validation/chain_test_L48_afm.log
+769acec384a98f76f8cde9b27a491446  validation/chain_test_summary.csv
+25d6bc960e39e9bf2e1dc0d903db86fa  validation/energy_check.log
+d95bbb2795559586f4d075ef5f7e175f  validation/energy_check.py
+78dfbcd0c1ca2b0a994238f562eaae7f  validation/table2_chain.py
